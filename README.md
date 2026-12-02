@@ -1,18 +1,18 @@
-# Добро пожаловать в репозиторий Drone Tales
+# Welcome to the Drone Tales repository
 
-## О чем это?
+## What is this about?
 
-Здесь вы найдете:
+Here you will find:
 
-- Мои **бесплатные** приложения.
-- Мои **бесплатные** прошивки и схемы устройств для Apple Home.
-- Проеты для моего [YouTube](https://www.youtube.com/@drone_tales) канала.
+- My **free** apps.
+- My **free** firmware and device schematics for Apple Home.
+- Projects for my [YouTube](https://www.youtube.com/@drone_tales) channel.
 
 ## Spektrum Telemetry Log File Viewer
 
-Эта программа была написана по просьбе одного пилота радиоуправляемого вертолета. Эту **совершенно бесплатную** программу вы найдете не [сайте](https://www.tlmviewer.com).
+This program was written at the request of an RC helicopter pilot. You can find this **completely free** program on the [website](https://www.tlmviewer.com).
 
-## Мои социальные сети
+## My social media
 
 - [YouTube](https://www.youtube.com/@drone_tales)
 - [Instagram](https://instagram.com/drone_tales/)
