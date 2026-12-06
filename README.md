@@ -14,6 +14,10 @@ Here you will find:
 
 A battery-powered greenhouse controller based on a LilyGO T-A7608E-H (ESP32 with an A7608 GSM modem). It wakes from deep sleep every 15 minutes, reads up to ten DS18B20 temperature sensors, and publishes the temperatures and the battery level over MQTT, so Homebridge exposes them as native Apple Home sensors. The project also includes a Python temperature logger and a web dashboard with historical charts. [Repository](https://github.com/DroneTales/GreenHouse)
 
+### Home Network Inventory
+
+A self-hosted web application that keeps a living inventory of a home network: devices, network interfaces, IP addresses, Wi-Fi networks, physical ports, credentials, services, and the connections between them. It supports several homes with per-user access, draws an interactive topology graph of the whole network, and exports the inventory to Excel or CSV. Runs on a Raspberry Pi with FastAPI and SQLite — no external database, no Node.js, no build step — and the interface is available in English and Russian. [Repository](https://github.com/DroneTales/HomeNetworkInventory)
+
 ### Spektrum Telemetry Log File Viewer
 
 This program was written at the request of an RC helicopter pilot. You can find this **completely free** program on the [website](https://www.tlmviewer.com).
