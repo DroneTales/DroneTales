@@ -10,6 +10,10 @@ Here you will find:
 
 ## Repositories
 
+### Audio Intercom for Apple Home
+
+A playback endpoint for a two-way audio intercom in Apple Home, built on an ESP32-C3 and a MAX98357A I2S amplifier. It receives the return audio stream (your voice from the iPhone) from Homebridge over UDP and plays it through the amplifier and a small speaker. Wi-Fi credentials are entered from a serial CLI and stored in NVS, and the device is addressed from homebridge-camera-ui with the returnAudioTarget option. [Repository](https://github.com/DroneTales/Intercom)
+
 ### Greenhouse Controller for Apple Home
 
 A battery-powered greenhouse controller based on a LilyGO T-A7608E-H (ESP32 with an A7608 GSM modem). It wakes from deep sleep every 15 minutes, reads up to ten DS18B20 temperature sensors, and publishes the temperatures and the battery level over MQTT, so Homebridge exposes them as native Apple Home sensors. The project also includes a Python temperature logger and a web dashboard with historical charts. [Repository](https://github.com/DroneTales/GreenHouse)
