@@ -24,7 +24,11 @@ A self-hosted web application that keeps a living inventory of a home network: d
 
 ### Spektrum Telemetry Log File Viewer
 
-This program was written at the request of an RC helicopter pilot. You can find this **completely free** program on the [website](https://www.tlmviewer.com).
+This program was written at the request of an RC helicopter pilot. You can find this **completely free** program on the [website](https://www.tlmviewer.com)
+
+### Simple Doorbell for Apple Home
+
+A DIY Apple Home doorbell built on an ESP32-C3 Super Mini and the electronics of an inexpensive 433 MHz wireless doorbell. It reads the receiver's ring pulse and reports it to Apple Home natively via HomeSpan, so the iPhone gets a doorbell notification and a HomePod can play the doorbell sound; the original chime keeps working and can be muted from the Home app. There is no camera and no Homebridge, and the repository includes the firmware, wiring steps and HomeKit setup guide. [Repository](https://github.com/DroneTales/SimpleDoorbell)
 
 ### Video Doorbell for Apple Home
 
