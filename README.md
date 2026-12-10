@@ -26,6 +26,10 @@ A self-hosted web application that keeps a living inventory of a home network: d
 
 A DIY Apple Home doorbell built on an ESP32-C3 Super Mini and the electronics of an inexpensive 433 MHz wireless doorbell. It reads the receiver's ring pulse and reports it to Apple Home natively via HomeSpan, so the iPhone gets a doorbell notification and a HomePod can play the doorbell sound; the original chime keeps working and can be muted from the Home app. There is no camera and no Homebridge, and the repository includes the firmware, wiring steps and HomeKit setup guide. [Repository](https://github.com/DroneTales/SimpleDoorbell)
 
+### Smart Relay for Apple Home
+
+A DIY smart relay that sits in the 220 V line and appears in Apple Home as a lamp, built on an ESP32-C3 Super Mini and HomeSpan. There is no handle and no switch on the case — the load is switched from the Home app, Siri and automations only, and the relay state is not stored, so after a power cut everything comes back off. Firmware updates run over Wi-Fi with rollback, and the repository includes the firmware, the Fritzing schematic and the board layout. [Repository](https://github.com/DroneTales/SmartRelay)
+
 ### Smart RF Switch for Apple Home
 
 A DIY Apple Home switch built on an ESP32-C3 Super Mini and an inexpensive 433 MHz wireless switch and relay set. The existing battery-powered wall button keeps working, and the relay at the lamp is switched from either that button or Apple Home through HomeSpan — no neutral wire at the switch, no gateway and no cloud. The ESP32 keeps the only state, so the two controls do not fight; two optocouplers isolate it from the mains side, and firmware updates run over Wi-Fi. The repository includes the firmware, Fritzing schematic, wiring diagram and 3D-printed case models. [Repository](https://github.com/DroneTales/SmartRfSwitch)
