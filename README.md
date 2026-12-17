@@ -26,6 +26,10 @@ A self-hosted web application that keeps a living inventory of a home network: d
 
 A DIY Apple Home doorbell built on an ESP32-C3 Super Mini and the electronics of an inexpensive 433 MHz wireless doorbell. It reads the receiver's ring pulse and reports it to Apple Home natively via HomeSpan, so the iPhone gets a doorbell notification and a HomePod can play the doorbell sound; the original chime keeps working and can be muted from the Home app. There is no camera and no Homebridge, and the repository includes the firmware, wiring steps and HomeKit setup guide. [Repository](https://github.com/DroneTales/SimpleDoorbell)
 
+### Video Doorbell for Apple Home
+
+A DIY video doorbell built on an ESP32-C3 Super Mini and the electronics of an inexpensive wireless doorbell. It rings locally, publishes an MQTT event that Homebridge turns into a native Apple Home doorbell notification, and shows video from any IP camera. Broker settings are entered from the HomeSpan CLI and stored in flash — no firmware editing required. [Repository](https://github.com/DroneTales/VideoDoorbell)
+
 ### Smart Relay for Apple Home
 
 A DIY smart relay that sits in the 220 V line and appears in Apple Home as a lamp, built on an ESP32-C3 Super Mini and HomeSpan. There is no handle and no switch on the case — the load is switched from the Home app, Siri and automations only, and the relay state is not stored, so after a power cut everything comes back off. Firmware updates run over Wi-Fi with rollback, and the repository includes the firmware, the Fritzing schematic and the board layout. [Repository](https://github.com/DroneTales/SmartRelay)
@@ -37,10 +41,6 @@ A DIY Apple Home switch built on an ESP32-C3 Super Mini and an inexpensive 433 M
 ### Spektrum Telemetry Log File Viewer
 
 This program was written at the request of an RC helicopter pilot. You can find this **completely free** program on the [website](https://www.tlmviewer.com)
-
-### Video Doorbell for Apple Home
-
-A DIY video doorbell built on an ESP32-C3 Super Mini and the electronics of an inexpensive wireless doorbell. It rings locally, publishes an MQTT event that Homebridge turns into a native Apple Home doorbell notification, and shows video from any IP camera. Broker settings are entered from the HomeSpan CLI and stored in flash — no firmware editing required. [Repository](https://github.com/DroneTales/VideoDoorbell)
 
 ## Hire me on Contra
 
