@@ -22,6 +22,10 @@ A battery-powered greenhouse controller based on a LilyGO T-A7608E-H (ESP32 with
 
 A self-hosted web application that keeps a living inventory of a home network: devices, network interfaces, IP addresses, Wi-Fi networks, physical ports, credentials, services, and the connections between them. It supports several homes with per-user access, draws an interactive topology graph of the whole network, and exports the inventory to Excel or CSV. Runs on a Raspberry Pi with FastAPI and SQLite — no external database, no Node.js, no build step — and the interface is available in English and Russian. [Repository](https://github.com/DroneTales/HomeNetworkInventory)
 
+### DHCP Manager
+
+A self-hosted web interface for managing an ISC DHCP server configuration on a Raspberry Pi or Linux host: subnets, dynamic ranges and pools, host reservations, global options, and lease times. Every change is validated, previewed as a diff, checked with `dhcpd -t`, and applied with a backup, service health check, and automatic rollback. The native `dhcpd.conf` remains the source of truth; SQLite stores only users, permissions, and sessions. The responsive interface is available in English and Russian, with light, dark, and system themes. [Repository](https://github.com/DroneTales/DhcpManager)
+
 ### Simple Doorbell for Apple Home
 
 A DIY Apple Home doorbell built on an ESP32-C3 Super Mini and the electronics of an inexpensive 433 MHz wireless doorbell. It reads the receiver's ring pulse and reports it to Apple Home natively via HomeSpan, so the iPhone gets a doorbell notification and a HomePod can play the doorbell sound; the original chime keeps working and can be muted from the Home app. There is no camera and no Homebridge, and the repository includes the firmware, wiring steps and HomeKit setup guide. [Repository](https://github.com/DroneTales/SimpleDoorbell)
